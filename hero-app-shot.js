@@ -16,9 +16,9 @@
         '.black-band{padding-top:72px!important;padding-bottom:48px!important;}',
         '.ms-app-shot-wrap{',
         '  width:100%;max-width:340px;margin:0 auto 28px;',
-        '  border-radius:28px;overflow:hidden;',
-        '  box-shadow:0 20px 50px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08);',
-        '  background:#111;',
+        '  border-radius:0;overflow:visible;',
+        '  box-shadow:none;',
+        '  background:transparent;',
         '}',
         '.ms-app-shot-wrap img{width:100%;height:auto;display:block;}',
         '@media (min-width:480px){.ms-app-shot-wrap{max-width:380px;}}'
